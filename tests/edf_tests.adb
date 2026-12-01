@@ -5,6 +5,7 @@
 --  To run: gprbuild -P test_runner.gpr && ./bin/test_runner
 
 with Ada.Text_IO; use Ada.Text_IO;
+with Ada.Command_Line; use Ada.Command_Line;
 with EDF_Scheduling; use EDF_Scheduling;
 
 procedure EDF_Tests is

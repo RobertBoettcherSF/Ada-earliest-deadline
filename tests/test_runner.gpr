@@ -1,12 +1,12 @@
 project Test_Runner is
    
-   for Source_Dirs use ("..", "tests");
+   for Source_Dirs use ("..", ".");
    for Object_Dir use "../obj";
    for Exec_Dir use "../bin";
    
-   --  Configures the compiler for Ada 2012 standard 
+   --  Configures the compiler for Ada 2022 
    package Compiler is
-      for Default_Switches ("Ada") use ("-gnat12", "-gnata", "-gnatwa");
+      for Default_Switches ("Ada") use ("-gnat2022", "-gnata", "-gnatwa");
    end Compiler;
 
    -- Main program
